@@ -1,0 +1,41 @@
+/* Design tokens: change a colour here and the whole site updates. */
+:root {
+  --primary: #5B4BEA;
+  --primary-600: #4A3BD6;
+  --primary-700: #3B2EB5;
+  --primary-50: #F1EFFE;
+  --primary-100: #E3DFFD;
+  --secondary: #FF6B4A;
+  --secondary-600: #F0532F;
+  --secondary-50: #FFF0EC;
+  --accent: #2DD4A8;
+  --accent-600: #14B98E;
+  --accent-50: #E6FBF4;
+  --warning: #F5A524;
+  --danger: #E5484D;
+  --danger-50: #FDECEC;
+  --success: #16A34A;
+  --success-50: #E8F8EE;
+
+  --bg: #FAFAF7;
+  --card: #FFFFFF;
+  --text: #1F2330;
+  --text-soft: #5B6275;
+  --text-faint: #8A91A3;
+  --border: #ECEAE4;
+  --border-strong: #DAD7CE;
+
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 1px 2px rgba(31, 35, 48, 0.05);
+  --shadow: 0 6px 20px rgba(31, 35, 48, 0.07);
+  --shadow-lg: 0 18px 44px rgba(60, 46, 181, 0.16);
+
+  --font: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --container: 1200px;
+  --nav-h: 72px;
+
+  --grad-hero: linear-gradient(135deg, #F1EFFE 0%, #FFF0EC 55%, #E6FBF4 100%);
+  --grad-brand: linear-gradient(135deg, #6D5DF6 0%, #5B4BEA 45%, #FF6B4A 130%);
+}

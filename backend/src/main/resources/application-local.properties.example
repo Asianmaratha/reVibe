@@ -1,0 +1,18 @@
+# Copy this file to application-local.properties (same folder). That file is git-ignored.
+# Put YOUR real MySQL password here.
+spring.datasource.url=jdbc:mysql://localhost:3306/revibe?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+# Optional: your own JWT secret (at least 32 characters)
+# app.jwt.secret=put-a-long-random-string-here-at-least-32-chars
+
+# Optional: real email OTP with Gmail (use a Google App Password, not your normal password)
+# app.mail.provider=smtp
+# app.mail.from=yourname@gmail.com
+# spring.mail.host=smtp.gmail.com
+# spring.mail.port=587
+# spring.mail.username=yourname@gmail.com
+# spring.mail.password=YOUR_16_LETTER_APP_PASSWORD
+# spring.mail.properties.mail.smtp.auth=true
+# spring.mail.properties.mail.smtp.starttls.enable=true
